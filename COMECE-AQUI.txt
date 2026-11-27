@@ -1,0 +1,15 @@
+NOSSO ENXOVAL 2027 — COMECE AQUI
+
+1) Crie um projeto no Supabase: https://supabase.com/
+2) No SQL Editor, execute o arquivo supabase/schema.sql.
+3) Copie a Project URL e a chave pública anon/publishable.
+4) Crie o arquivo .env.local a partir de .env.example (para testar localmente).
+5) Envie a pasta para um repositório GitHub.
+6) Importe o repositório na Vercel: https://vercel.com/
+7) Na Vercel, configure as variáveis VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY.
+8) Faça Deploy e compartilhe o link .vercel.app.
+
+ATENÇÃO:
+Este checklist é público para qualquer pessoa com o link. Qualquer visitante pode marcar,
+desmarcar e alterar as anotações. Não coloque dados sensíveis. Nunca use a chave service_role
+no frontend. Use somente a chave pública anon/publishable.
